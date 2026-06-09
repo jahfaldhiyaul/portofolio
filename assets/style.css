@@ -1,0 +1,176 @@
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px; 
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background-color: #f8fafc;
+  color: #0f172a;
+}
+
+.scroll-smooth {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
+
+.navbar-fixed {
+  background-color: rgba(255, 255, 255, 0.7) !important;
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+/* ==========================================================================
+   EFEK HOVER & TERTEKAN PADA MENU NAVBAR
+   ========================================================================== */
+.nav-link {
+  color: #334155;
+  padding: 8px 16px;
+  border-radius: 6px;
+  transition: all 0.2s ease-in-out; 
+  display: inline-block;
+  text-decoration: none;
+}
+
+/* Hover: Timbul dengan Pancaran */
+.nav-link:hover {
+  color: #000000 !important;
+  background-color: rgba(37, 99, 235, 0.08);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); 
+}
+
+/* Active: Efek amblas ke dalam */
+.nav-link:active {
+  transform: translateY(1px); 
+  box-shadow: inset 0 2px 4px rgba(30, 58, 138, 0.2); 
+}
+
+/* ==========================================================================
+   LAYOUT & KOMPONEN PROFIL
+   ========================================================================== */
+.blob-bg {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1;
+}
+
+.profile-img {
+  position: relative;
+  z-index: 2;
+}
+
+#to-top {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 9999;
+  width: 50px;
+  height: 50px;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%; /* Diperbaiki dari yang sebelumnya kosong */
+}
+
+/* ==========================================================================
+   UTILITY & UTAMA CUSTOM COLOR (BIRU GELAP)
+   ========================================================================== */
+.text-primary-custom {
+  color: #1e3a8a !important; 
+}
+
+.bg-primary-custom {
+  background-color: #1e3a8a !important; 
+}
+
+/* ==========================================================================
+   TOMBOL PRIMER: "MULAI DISKUSI PROYEK" (.btn-primary-custom)
+   ========================================================================== */
+.btn-primary-custom {
+  background-color: #1e3a8a !important; 
+  border-color: #1e3a8a !important;
+  color: #ffffff !important;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-primary-custom:hover {
+  background-color: #2563eb !important; 
+  border-color: #2563eb !important;
+  transform: translateY(-3px) scale(1.02); 
+  box-shadow: 0 10px 25px rgba(37, 99, 235, 0.4); 
+}
+
+.btn-primary-custom:active {
+  transform: translateY(1px) scale(0.99);
+  box-shadow: 0 4px 10px rgba(37, 99, 235, 0.2);
+}
+
+/* ==========================================================================
+   TOMBOL SEKUNDER: "LIHAT KARYA" (.btn-outline-secondary)
+   ========================================================================== */
+.btn-outline-secondary {
+  color: #475569 !important;
+  border: 2px solid #cbd5e1 !important; 
+  background-color: transparent !important;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.btn-outline-secondary:hover {
+  background-color: #334155 !important;
+  border-color: #334155 !important;
+  color: #ffffff !important;
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(51, 65, 85, 0.15);
+}
+
+.btn-outline-secondary:active {
+  transform: translateY(1px);
+  box-shadow: 0 4px 8px rgba(51, 65, 85, 0.1);
+}
+
+/* ==========================================================================
+   EFEK KARTU PORTOFOLIO (.card-hover)
+   ========================================================================== */
+.card-hover {
+  transition: all 0.3s ease;
+}
+.card-hover:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.08) !important;
+}
+
+/* ==========================================================================
+   DARK SYSTEM FOR ABOUT SECTION
+   ========================================================================== */
+#about {
+  background-color: #0b0f19 !important; 
+  color: #ffffff !important;
+  padding: 80px 0 !important;
+}
+
+#about h2, #about h3 {
+  color: #ffffff !important;
+}
+
+#about p {
+  color: #94a3b8 !important; 
+}
+
+#about .text-primary-custom {
+  color: #38bdf8 !important; 
+}
+
+#about .btn-outline-secondary {
+  color: #f1f5f9 !important;
+  border-color: #334155 !important;
+}
+
+#about .btn-outline-secondary:hover {
+  background-color: #ffffff !important;
+  color: #0b0f19 !important;
+}
